@@ -55,10 +55,7 @@ Proyek ini membangun kerangka pemodelan ***hybrid* (Unsupervised + Supervised)**
 ├── GMD_20negara_1950_2024.csv                               # Dataset terfilter 20 negara (1.500 x 162)
 ├── GMD_siap_pakai.csv                                       # Dataset siap pemodelan hasil rekayasa fitur (1.100 x 25)
 ├── Laporan_Akhir_Project_Kecerdasan_Artifisial_Kel 10.pdf   # Laporan Akhir (PDF)
-├── Laporan_Akhir_Project_Kecerdasan_Artifisial.docx         # Laporan Akhir (Word)
-├── PPT_Kelompok 10_Kecerdasan_Artifisial.pdf                # Slide Presentasi (PDF)
-├── Laporan_Kemajuan_Project_Kecerdasan_Artifisial-.docx.pdf # Laporan Kemajuan (Tahap 2)
-└── Proposal_Project_Akhir_KMeans_ANN.docx (1).pdf           # Proposal Project (Tahap 1)
+└── PPT_Kelompok 10_Kecerdasan_Artifisial.pdf                # Slide Presentasi (PDF)
 ```
 
 ---
